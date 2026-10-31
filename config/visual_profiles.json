@@ -1,0 +1,117 @@
+{
+  "engine": "LIA Visual Engine",
+  "version": "2.0",
+  "description": "Perfiles cinematograficos combinables para reels",
+  "default_quality": "balanced_4gb",
+  "quality_profiles": {
+    "balanced_4gb": {
+      "name": "Calidad equilibrada RTX 3050 4GB",
+      "width": 512,
+      "height": 768,
+      "steps": 25,
+      "cfg": 7.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "batch_size": 1,
+      "candidates_per_scene": 3
+    }
+  },
+  "combination": {
+    "enabled": true,
+    "maximum_styles": 5,
+    "method": "ordered_prompt_composition",
+    "separator": ", "
+  },
+  "profiles": {
+    "spectacular_construction": {
+      "name": "Construccion espectacular",
+      "positive": [
+        "spectacular large scale construction",
+        "impressive architectural engineering",
+        "dramatic sense of scale",
+        "highly detailed construction machinery",
+        "cinematic wide angle composition",
+        "realistic materials and textures"
+      ],
+      "negative": [
+        "toy construction equipment",
+        "miniature buildings",
+        "unrealistic structural geometry"
+      ]
+    },
+    "mystery_secrets": {
+      "name": "Misterio y secretos",
+      "positive": [
+        "mysterious cinematic atmosphere",
+        "hidden architectural spaces",
+        "dramatic shadows",
+        "atmospheric volumetric lighting",
+        "intriguing visual storytelling",
+        "subtle environmental details"
+      ],
+      "negative": [
+        "flat lighting",
+        "cartoon horror",
+        "excessive visual clutter"
+      ]
+    },
+    "science_fiction": {
+      "name": "Ciencia ficcion",
+      "positive": [
+        "believable futuristic technology",
+        "advanced architectural design",
+        "cinematic science fiction environment",
+        "detailed futuristic machinery",
+        "realistic futuristic materials",
+        "dramatic environmental lighting"
+      ],
+      "negative": [
+        "cheap plastic surfaces",
+        "cartoon spaceship",
+        "incoherent futuristic structures"
+      ]
+    },
+    "luxury_architecture": {
+      "name": "Arquitectura de lujo",
+      "positive": [
+        "luxury architectural photography",
+        "premium contemporary design",
+        "sophisticated interior and exterior materials",
+        "elegant architectural lighting",
+        "refined composition",
+        "high end realistic finishes"
+      ],
+      "negative": [
+        "cheap furniture",
+        "poorly constructed architecture",
+        "distorted room geometry"
+      ]
+    },
+    "hyperreal_documentary": {
+      "name": "Documental hiperrealista",
+      "positive": [
+        "authentic documentary photography",
+        "natural realistic lighting",
+        "physically plausible environment",
+        "real world textures",
+        "believable photographic details",
+        "professional camera realism"
+      ],
+      "negative": [
+        "computer generated appearance",
+        "plastic textures",
+        "overprocessed image",
+        "artificial looking lighting"
+      ]
+    }
+  },
+  "global_negative": [
+    "low quality",
+    "blurry",
+    "bad perspective",
+    "distorted architecture",
+    "unrealistic geometry",
+    "watermark",
+    "text artifacts"
+  ]
+}

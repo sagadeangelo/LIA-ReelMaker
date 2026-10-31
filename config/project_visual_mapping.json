@@ -1,0 +1,26 @@
+{
+  "version": "2.0",
+  "description": "Relacion automatica entre los tipos de proyecto y los perfiles cinematograficos de LIA Visual Engine.",
+  "default_quality_profile": "balanced_4gb",
+  "project_profiles": {
+    "construction": {
+      "name": "Construccion",
+      "visual_style": "spectacular_construction"
+    },
+    "transformations": {
+      "name": "Transformaciones",
+      "visual_style": "hyperreal_documentary"
+    },
+    "suspense": {
+      "name": "Suspenso",
+      "visual_style": "mystery_secrets"
+    },
+    "science-fiction": {
+      "name": "Ciencia ficcion",
+      "visual_style": "science_fiction"
+    }
+  },
+  "reserved_styles": [
+    "luxury_architecture"
+  ]
+}

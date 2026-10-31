@@ -1,0 +1,10 @@
+﻿{
+  "id": "rtx3050_4gb",
+  "name": "NVIDIA RTX 3050 - 4 GB",
+  "vram_gb": 4,
+  "generation_width": 432,
+  "generation_height": 768,
+  "batch_size": 1,
+  "sequential_generation": true,
+  "tiled_vae": true
+}

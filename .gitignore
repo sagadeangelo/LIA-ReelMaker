@@ -1,0 +1,95 @@
+﻿.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/projects/*
+data/cache/*
+data/logs/*
+data/exports/*
+data/temp/*
+!data/projects/.gitkeep
+!data/cache/.gitkeep
+!data/logs/.gitkeep
+!data/exports/.gitkeep
+!data/temp/.gitkeep
+
+# ==========================================
+# LIA-REELMAKER - SEGURIDAD GITHUB
+# ==========================================
+
+# Respaldos locales
+*.backup_*
+*.backup_*
+*.bak
+*.orig
+backups/
+
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secrets*.json
+
+# Modelos IA y archivos pesados
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.gguf
+
+# Videos y renders generados
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Cache y compilaciones
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+node_modules/
+frontend/dist/
+
+# Archivos locales del editor
+.vscode/
+.idea/
+
+# ==========================================
+# RESPALDOS ADICIONALES LIA-REELMAKER
+# ==========================================
+
+*.bak_*
+*.encoding-backup
+*.final-encoding-backup
+*.backup
+*.backup-*
+*.old
+*.orig
+*.save
+
+# Respaldos del propio gitignore
+.gitignore.backup_*
+
+
+# Respaldos historicos del frontend
+*.before-*
+
+# Reportes locales de inspeccion
+workflow_inspection.txt
+

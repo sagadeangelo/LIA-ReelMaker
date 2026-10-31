@@ -1,0 +1,6 @@
+﻿{
+  "id": "high_quality",
+  "name": "Alta calidad",
+  "requires_capability_check": true,
+  "sequential_generation": true
+}
